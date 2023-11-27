@@ -1,3 +1,3 @@
-# [Home](https://github.com/hsyoodev/foodriskmap/wiki)
+# FoodRiskMap
 
 ## Devlog
