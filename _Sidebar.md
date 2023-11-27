@@ -1,8 +1,6 @@
 # FoodRiskMap
 
 <details>
-<summary>Devlog</summary>
-<div markdown="1">
-- [[👨‍💻 20231124|👨‍💻 20231124]]
-</div>
+<summary>📒 Devlog</summary>
+- [[👨‍💻 20231124]]
 </details>
